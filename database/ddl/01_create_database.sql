@@ -1,0 +1,2 @@
+DROP DATABASE IF EXISTS geomarket_db;
+CREATE DATABASE geomarket_db;
